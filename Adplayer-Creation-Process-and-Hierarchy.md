@@ -12,6 +12,9 @@ At the time of instantiation, an AdPlayer acts in “sub” status and attempts 
 var adPlayerSub = new AdPlayer(‘Test2’, ‘ad-child’);  
     </script>
   </div>
+
+</div>
+
 ```
 
 
