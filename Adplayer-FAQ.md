@@ -47,5 +47,6 @@ We are looking at support for this concern, and hope to have a guaranteed method
 The AdPlayer API allows the ability to listen to events fired across an AdPlayer delivery chain.  When an impression, or any event, is tracked through the AdPlayer, all subscribers to this event will be notified.  Please see the API documentation on implementation details. 
 
 
+
  
 
