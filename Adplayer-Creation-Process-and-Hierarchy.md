@@ -25,7 +25,7 @@ The creation routine relies on the existence of a DOM Container/Reference to cor
   <script type="text/javascript">
     var adPlayer = new AdPlayer('Test', 'ad-container');  
   </script>
-  <!—Ad Tag / Creative -->
+  <!-- Ad Tag / Creative -->
 </div>
 ```
 
@@ -59,10 +59,10 @@ Through the use of "postMessage," which is supported in modern browsers, the cre
 In order to support an iFrame delivery approach in older browsers, a stub file is needed to allow cross-domain communication.  The AdPlayer package contains a stub file (apstub.html) that should be referenced to and installed on the web page host domain.
 
 ```yaml
-<div id=”ad-containter”>
-  <script type=”text/javascript”>
-    var adPlayer= new AdPlayer('Test’); // No DOM reference set
-    adPlayer.addPrivacyInfo('ADTECH', ‘Message to pass.’, 'http://optout.com');
+<div id="ad-containter">
+  <script type="text/javascript">
+    var adPlayer= new AdPlayer('Test'); // No DOM reference set
+    adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
 
     // Friendly iFrame (stub file)
     document.write('<iframe id="friendlyIframe" width="300" height="250" border="0"></iframe>');
@@ -75,17 +75,17 @@ AdPlayer allows the ability to use another player as a reference player.  This m
 
 ```yaml
 <div id="ad-container">
-  <script type=”text/javascript”>
-    var adPlayer = new AdPlayer(‘Test’, ‘ad-container’);  
+  <script type='text/javascript'>
+    var adPlayer = new AdPlayer('Test', 'ad-container');  
   </script>
-  <!—Ad Tag / Creative -->
+  <!-- Ad Tag / Creative -->
 </div>
-<!— Page Content -->
+<!-- Page Content -->
 <div id="ad-ref">
-  <script type=”text/javascript”>
-    var refPlayer = new AdPlayer(‘RefTest’, ‘ad-ref’, null, adPlayer);  
+  <script type="text/javascript">
+    var refPlayer = new AdPlayer('RefTest', 'ad-ref', null, adPlayer);  
   </script>
-  <!—Ad Tag / Creative -->
+  <!-- Ad Tag / Creative -->
 </div>
 ```
 
