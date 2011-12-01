@@ -1,7 +1,7 @@
 At the time of instantiation, an AdPlayer acts in “sub” status and attempts to look for a top-most existing parent-player.  If no parent-player is found, the current AdPlayer becomes a “main” status and will host all other “sub” players that fall within its DOM hierarchy chain.
 
 ```yaml
-`<div id="ad-container">
+<div id="ad-container">
   <script type=”text/javascript”>
     var adPlayerMain = new AdPlayer(‘Test1’, ‘ad-container’);  
   </script>
@@ -12,8 +12,6 @@ At the time of instantiation, an AdPlayer acts in “sub” status and attempts 
 var adPlayerSub = new AdPlayer(‘Test2’, ‘ad-child’);  
     </script>
   </div>
-
-</div>`
 ```
 
 
