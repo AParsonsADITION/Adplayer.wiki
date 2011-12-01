@@ -48,6 +48,6 @@ The AdPlayer API allows the ability to listen to events fired across an AdPlayer
 
 [[adplayerflowdiagram.jpg]]
 
-
+![Flow](adplayerflowdiagram.jpg)
  
 
