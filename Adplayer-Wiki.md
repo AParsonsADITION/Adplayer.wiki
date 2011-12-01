@@ -1,6 +1,6 @@
 Welcome to the Adplayer wiki!
 
-[[Adplayer FAQ]]
+## [[Adplayer FAQ]]
 
 Purpose: To offer a standard script based open ad environment in which publishers or networks can offer additional consumer ad options and vendor control, supporting the entire chain of delivery.
 This set of tools has been tested to work in multiple delivery environments, and offers full CSS based control of presentation of the overlay solution.
