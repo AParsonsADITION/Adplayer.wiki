@@ -2,14 +2,14 @@ At the time of instantiation, an AdPlayer acts in “sub” status and attempts 
 
 ```yaml
 <div id="ad-container">
-  <script type=”text/javascript”>
-    var adPlayerMain = new AdPlayer(‘Test1’, ‘ad-container’);  
+  <script type="text/javascript">
+    var adPlayerMain = new AdPlayer('Test1', 'ad-container');  
   </script>
   
   <div id="ad-child">
-    <script type=”text/javascript”>
+    <script type="text/javascript">
         // adPlayerSub references adPlayerMain as parent
-var adPlayerSub = new AdPlayer(‘Test2’, ‘ad-child’);  
+var adPlayerSub = new AdPlayer('Test2', 'ad-child');  
     </script>
   </div>
 
@@ -22,8 +22,8 @@ The creation routine relies on the existence of a DOM Container/Reference to cor
 
 ```yaml
 <div id="ad-container">
-  <script type=”text/javascript”>
-    var adPlayer = new AdPlayer(‘Test’, ‘ad-container’);  
+  <script type="text/javascript">
+    var adPlayer = new AdPlayer('Test', 'ad-container');  
   </script>
   <!—Ad Tag / Creative -->
 </div>
@@ -32,10 +32,10 @@ The creation routine relies on the existence of a DOM Container/Reference to cor
 However, if a DOM container/reference cannot be set, AdPlayer will use a “document.write” statement as a starting reference for the creation routine.  It is recommended to always deliver a DOM reference/container along with the AdPlayer instance to avoid use of this fallback.
 
 ```yaml
-<script type=”text/javascript”>
+<script type="text/javascript">
 try {
-  var adPlayer= new AdPlayer('Test’); // No DOM reference set
-  adPlayer.addPrivacyInfo('ADTECH', ‘Message to pass.’, 'http://optout.com');
+  var adPlayer= new AdPlayer('Test'); // No DOM reference set
+  adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
 } catch(e) {}
 
 // AD Code here
@@ -44,15 +44,15 @@ try {
 
 ### iFrame support
 
-Through the use of “postMessage,” which is supported in modern browsers, the creation routine is set up similar to the standard process.
+Through the use of "postMessage," which is supported in modern browsers, the creation routine is set up similar to the standard process.
 
 ```yaml
-<div id=”ad-containter”>
-  <script type=”text/javascript”>
-    var adPlayer= new AdPlayer('Test’); // No DOM reference set
-    adPlayer.addPrivacyInfo('ADTECH', ‘Message to pass.’, 'http://optout.com');
+<div id="ad-containter">
+  <script type="text/javascript">
+    var adPlayer= new AdPlayer('Test'); // No DOM reference set
+    adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
   </script>
-  <iframe id=”tag-frame” width=”300” height=”250”></iframe>
+  <iframe id="tag-frame" width="300" height="250"></iframe>
 </div>
 ```
 
