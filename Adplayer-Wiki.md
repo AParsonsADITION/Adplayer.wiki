@@ -1,4 +1,8 @@
-# The Adplayer
+# The Adplayer is a container on the ad placements which interacts with the ad and the placement and which offers the options of event handling, OBA/ Privacy Information and Wepgae events for special rich media formats. 
+
+The installation instruction will get you started.
+
+After that, check out our [[Adplayer FAQ]] page.
 
 ### Purpose: 
 To offer a standard script based open ad environment in which publishers or networks can offer additional consumer ad options and vendor control, supporting the entire chain of delivery.
