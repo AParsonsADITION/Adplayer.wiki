@@ -33,4 +33,4 @@ gpl license (gpl.txt)
 
 # Download latest Build
 
-The latest AdPlayer builds can be downloaded here:[[Download Latest Build]]
+The latest AdPlayer builds can be downloaded [Download Adplayer](https://github.com/labadserver/Adplayer/downloads):[[Download Latest Build]]
