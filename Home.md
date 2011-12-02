@@ -1,4 +1,5 @@
 The Adplayer is a container on the ad placements which interacts with the ad and the placement and which offers the options of event handling, OBA/ Privacy Information and Webpage events for special rich media formats. 
+The below sections will help to set up, configure and use the Adplayer.
 
 * [Download latest Build of Adplayer](https://github.com/labadserver/Adplayer/downloads)
 * [[Adplayer Creation Process and Hierarchy]]
