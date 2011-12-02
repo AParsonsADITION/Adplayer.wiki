@@ -1,4 +1,4 @@
-# The Adplayer is a container on the ad placements which interacts with the ad and the placement and which offers the options of event handling, OBA/ Privacy Information and Wepgae events for special rich media formats. 
+The Adplayer is a container on the ad placements which interacts with the ad and the placement and which offers the options of event handling, OBA/ Privacy Information and Wepgae events for special rich media formats. 
 
 The installation instruction will get you started.
 
