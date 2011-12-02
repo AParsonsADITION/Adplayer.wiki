@@ -31,7 +31,3 @@ api documentation (JSDOC output)
 demo pages (index.html, iframe.html)
 gpl license (gpl.txt)
 
-# Check out the FAQ and Guidelines
-
-## [[Adplayer FAQ]]
-## [[The Guidelines]]
