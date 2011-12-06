@@ -4,6 +4,7 @@ The below sections will help to set up, configure and use the Adplayer.
 * [Download latest Build of Adplayer](https://github.com/labadserver/Adplayer/downloads)
 * [[Adplayer Creation Process and Hierarchy]]
 * [[API Documentation]]
+* [[Examples]]
 * After that, check out our [[Adplayer FAQ]] page.
 
 ### Purpose: 
