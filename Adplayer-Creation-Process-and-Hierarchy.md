@@ -1,4 +1,4 @@
-* [[Home]]
+Back to [[Home]]
 
 At the time of instantiation, an AdPlayer acts in “sub” status and attempts to look for a top-most existing parent-player.  If no parent-player is found, the current AdPlayer becomes a “main” status and will host all other “sub” players that fall within its DOM hierarchy chain.
 
