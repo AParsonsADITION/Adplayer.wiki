@@ -83,8 +83,8 @@ The publisher needs to do the following to enable AdPlayer able adverts to be se
 
 For Javascript Tag Delivery there is no extra configurations or setting up the publisher needs to do but for IFrame and Friendly IFrame tag delivery then the publisher will need todo the following to deliver ads via a friendly I-Frames
 
-* Install the iframe-stub html file and make it accessible under the same URL as the web page that will be rendering the adverts. For example if the publisher webpage url is http://www.example.com then the page should be available have a url of http://www.example.com/some/path/apstub.html
-* Insert the following code where you wish the Iframe banner to be render. The adloc needs to be set to the url of the advert/tag javascript file to be rendered in the friendly iframe.
+* Install the iframe-stub html file and make it accessible under the same URL as the web page that will be rendering the adverts. For example if the publisher webpage url is http://www.example.com then the page should have a url of http://www.example.com/some/path/apstub.html
+* Insert the following code where you wish the Iframe banner to be rendered. The adloc needs to be set to the url of the advert/tag javascript file to be rendered in the friendly iframe.
 
 ```
   <div id="ad1-iframe">
@@ -103,7 +103,7 @@ For Iframe tags to be rendered on the publishers page the publisher will need to
 
 * Remove the alert in the iframe.html file because this is purely for debugging the iframe PRIVACY.OPEN event and fix the links to the adplayer javascript and style sheet and provide it to any of your clients who provide you with iframe tags.
 
-From this point the publisher is setup and is ready to display AdPlayer. The publisher is able to customize the css styles to ensure that the look and feel matches that of the publishers styling themes.
+From this point the publisher is setup and is ready to display the AdPlayer. The publisher is able to customize the css styles to ensure that the look and feel matches that of the publishers styling themes.
 
 ### Third Party Statistics and Targeting Entities
 These entities simply need to create a player and assign the opt out link followed by the call to the next entity in the call chain.
