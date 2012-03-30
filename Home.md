@@ -5,6 +5,7 @@ The below sections will help to set up, configure and use the Adplayer.
 * [[Adplayer Creation Process and Hierarchy]]
 * [[API Documentation]]
 * [[Examples]]
+* [[Implementation Guide]]
 * After that, check out our [[Adplayer FAQ]] page.
 
 ### Purpose: 
