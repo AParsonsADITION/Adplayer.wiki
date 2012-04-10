@@ -2,14 +2,14 @@
 * [What sizes/delivery are supported?](#size-delivery)
 * [What if I don’t add information to the chain?](#dont-add-information)
 * [What about a noscript solution?](#noscript-solution)
-* [How do I add my content?]{#add-content}
-* [Is there mandatory metadata?]{#meta-data}
-* [Does my adserver support AdPlayer?]{#adserver-support}
-* [How would I change the icon?]{#change-icon}
-* [How do I use the API?]{#use-api}
-* [How is the Opt Out process be handled and confirmed?]{#opt-out-process}
-* [Does it work with iFrames?]{#iframe-support}
-* [How do you ensure the the last partner in the chain fires the AdImpression event?]{#fire-ai-event}
+* [How do I add my content?](#add-content)
+* [Is there mandatory metadata?](#meta-data)
+* [Does my adserver support AdPlayer?](#adserver-support)
+* [How would I change the icon?](#change-icon)
+* [How do I use the API?](#use-api)
+* [How is the Opt Out process be handled and confirmed?](#opt-out-process)
+* [Does it work with iFrames?](#iframe-support)
+* [How do you ensure the the last partner in the chain fires the AdImpression event?](#fire-ai-event)
 
 ***
 
