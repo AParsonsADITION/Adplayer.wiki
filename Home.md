@@ -61,9 +61,9 @@ The publisher needs to do the following to enable AdPlayer able adverts to be se
 
 ```
   <head>
-    <script type="text/javascript" src="http://yourserverurl/path/to/adplayer-0.5.9.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="css/adplayer-0.5.9-style.css" />
-    <!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="css/adplayer-0.5.9-style-ie.css" /><!--[endif]-->
+    <script type="text/javascript" src="http://yourserverurl/path/to/adplayer-x.x.x.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="css/adplayer-x.x.x-style.css" />
+    <!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="css/adplayer-x.x.x-style-ie.css" /><!--[endif]-->
   </head>
 ```
 
