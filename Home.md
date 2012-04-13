@@ -115,18 +115,18 @@ The Ad Server should create an AdPlayer before rendering the advert and attach t
 ### Some Information about the Events
 The Framework Actively fires the following Events:
 
-* AdEvent.INIT – When the page has loaded and the players have been created.
-* AdEvent.PRIVACY_CLICK – This is fired whenever the privacy icon is clicked.
-* AdEvent.PRIVACY_OPEN – This fires every time the privacy div is opened.
-* AdEvent.PRIVACY_CLOSE – This is fired every time the privacy div is closed.
-* AdEvent.TRACK – Fired by the iframe container to initiate the discovery of the Iframe in the publisher page and used to link iframe player to the player chain of its parent player.
-* AdEvent.COUNT – This is fired from the friendly iframe to count the number of iframes in the player chain.
+* $ADP.AdEvent.INIT – When the page has loaded and the players have been created.
+* $ADP.AdEvent.PRIVACY_CLICK – This is fired whenever the privacy icon is clicked.
+* $ADP.AdEvent.PRIVACY_OPEN – This fires every time the privacy div is opened.
+* $ADP.AdEvent.PRIVACY_CLOSE – This is fired every time the privacy div is closed.
+* $ADP.AdEvent.TRACK – Fired by the iframe container to initiate the discovery of the Iframe in the publisher page and used to link iframe player to the player chain of its parent player.
+* $ADP.AdEvent.COUNT – This is fired from the friendly iframe to count the number of iframes in the player chain.
 
 The Framework includes the following extra events that can be triggered by the publisher, agency and or ad server code:
 
-* AdEvent.LOAD
-* AdEvent.REMOVE
-* AdEvent.SHOW
-* AdEvent.HIDE
-* AdEvent.PROGRESS
-* AdEvent.CLICK
+* $ADP.AdEvent.LOAD
+* $ADP.AdEvent.REMOVE
+* $ADP.AdEvent.SHOW
+* $ADP.AdEvent.HIDE
+* $ADP.AdEvent.PROGRESS
+* $ADP.AdEvent.CLICK
