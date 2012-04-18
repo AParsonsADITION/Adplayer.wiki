@@ -74,7 +74,7 @@ The publisher needs to do the following to enable AdPlayer able adverts to be se
 <body>
   <div id="publisher-container">
     <script type="text/javascript">
-      var adPlayer = new AdPlayer('Player name', 'publisher-container');
+      var adPlayer = new $ADP.AdPlayer('Player name', 'publisher-container');
       adPlayer.addPrivacyInfo('Publisher Name', 'Opt out of this campaign Short Text','http://www.example.com/opt-out-link');
     </script>
     <!-- Adverts included HERE -->
@@ -90,7 +90,7 @@ For Javascript Tag Delivery there is no extra configurations or setting up the p
 ```
   <div id="ad1-iframe">
     <script type="text/javascript">
-      var ifrAdPlayer = new AdPlayer('FRIENDLY_IFRAME_CONTAINER', 'ad1-iframe');
+      var ifrAdPlayer = new $ADP.AdPlayer('FRIENDLY_IFRAME_CONTAINER', 'ad1-iframe');
       friendlyIframeAdPlayer.addPrivacyInfo('FRIENDLY_IFRAME_CONTAINER', 'Friendly iFrame container message...','http://www.example.com/Fiframecontainer');
       document.write('<iframe id="friendlyIframe" width="300" height="250" border="0" scrolling="no"></iframe>');
       document.getElementById('friendlyIframe').src ='http://www.example.com/some/path/apstub.html#{"adloc":"http://www.example.com/javascript/file/location"}';
