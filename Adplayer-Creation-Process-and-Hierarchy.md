@@ -1,17 +1,16 @@
 
-
 At the time of instantiation, an AdPlayer acts in “sub” status and attempts to look for a top-most existing parent-player.  If no parent-player is found, the current AdPlayer becomes a “main” status and will host all other “sub” players that fall within its DOM hierarchy chain.
 
 ```yaml
 <div id="ad-container">
   <script type="text/javascript">
-    var adPlayerMain = new AdPlayer('Test1', 'ad-container');  
+    var adPlayerMain = new $ADP.AdPlayer('Test1', 'ad-container');  
   </script>
   
   <div id="ad-child">
     <script type="text/javascript">
         // adPlayerSub references adPlayerMain as parent
-var adPlayerSub = new AdPlayer('Test2', 'ad-child');  
+var adPlayerSub = new $ADP.AdPlayer('Test2', 'ad-child');  
     </script>
   </div>
 
@@ -25,7 +24,7 @@ The creation routine relies on the existence of a DOM Container/Reference to cor
 ```yaml
 <div id="ad-container">
   <script type="text/javascript">
-    var adPlayer = new AdPlayer('Test', 'ad-container');  
+    var adPlayer = new $ADP.AdPlayer('Test', 'ad-container');  
   </script>
   <!-- Ad Tag / Creative -->
 </div>
@@ -36,7 +35,7 @@ However, if a DOM container/reference cannot be set, AdPlayer will use a “docu
 ```yaml
 <script type="text/javascript">
 try {
-  var adPlayer= new AdPlayer('Test'); // No DOM reference set
+  var adPlayer= new $ADP.AdPlayer('Test'); // No DOM reference set
   adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
 } catch(e) {}
 
@@ -51,7 +50,7 @@ Through the use of "postMessage," which is supported in modern browsers, the cre
 ```yaml
 <div id="ad-containter">
   <script type="text/javascript">
-    var adPlayer= new AdPlayer('Test'); // No DOM reference set
+    var adPlayer= new $ADP.AdPlayer('Test'); // No DOM reference set
     adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
   </script>
   <iframe id="tag-frame" width="300" height="250"></iframe>
@@ -63,7 +62,7 @@ In order to support an iFrame delivery approach in older browsers, a stub file i
 ```yaml
 <div id="ad-containter">
   <script type="text/javascript">
-    var adPlayer= new AdPlayer('Test'); // No DOM reference set
+    var adPlayer= new $ADP.AdPlayer('Test'); // No DOM reference set
     adPlayer.addPrivacyInfo('ADTECH', 'Message to pass.', 'http://optout.com');
 
     // Friendly iFrame (stub file)
@@ -78,14 +77,14 @@ AdPlayer allows the ability to use another player as a reference player.  This m
 ```yaml
 <div id="ad-container">
   <script type='text/javascript'>
-    var adPlayer = new AdPlayer('Test', 'ad-container');  
+    var adPlayer = new $ADP.AdPlayer('Test', 'ad-container');  
   </script>
   <!-- Ad Tag / Creative -->
 </div>
 <!-- Page Content -->
 <div id="ad-ref">
   <script type="text/javascript">
-    var refPlayer = new AdPlayer('RefTest', 'ad-ref', null, adPlayer);  
+    var refPlayer = new $ADP.AdPlayer('RefTest', 'ad-ref', null, adPlayer);  
   </script>
   <!-- Ad Tag / Creative -->
 </div>
