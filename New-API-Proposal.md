@@ -18,5 +18,7 @@ It is not required to use the new initializer, because this is prone to errors. 
 
 The main functions should be as small as possible, leaving the main tasks to the prototypical methods.
 
+Methods that are not required to return a specific result should always return this in order to be chainable.
+
 ***
 Proposed by @atk (Alex Kloss)
