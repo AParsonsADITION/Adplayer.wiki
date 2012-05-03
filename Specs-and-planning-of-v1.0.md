@@ -3,48 +3,48 @@
 The team decided to use Ingrid Gräfens prototype as the basis for the next adplayer version.
 After a review of the code the team came to the conclusion that it’s a good starting point, but the team also identified a list of open items:
 
-### Open items / ToDo's
+### Open items / ToDo's **(Task assignment and status)**
 
 * Friendly Iframe Support (transfer of data from parent into friendly iframe)
 **--> Ingrid (IG) will provide a first version (done)**
 **--> AB (ADITION) is working on this task based on IG’s version -> 2012-05-10**
 
 * Fallback-Button: the team decided to support a fallback button position which is specified by the party who creates the first adplayer. The solution works, but it’s unclear how to handle popups.
---> for V1.0 no further action required
+**--> for V1.0 no further action required**
 
 * Non-Friendly-Iframe-Support: we make it optional, publisher can decide whether he wants to support non-friendly-iframes.	postMessage support needs to be added to registry
---> AB (ADITION) is working on this task based on IG’s version -> 2012-05-10
+**--> AB (ADITION) is working on this task based on IG’s version -> 2012-05-10**
 
 * Display of OBA information: we will support two modes: layer (default) and popup. To avoid style conflicts we decided to place a iframe inside the layer. Per default the layer is used to show the information but everyone in the chain can change the setting into ‘popup’. The setting ‘popup’ has always priority and can’t be changed back into layer.
---> TASK NOT ASSIGNED YET. Support for this needs to get implemented
+**--> TASK NOT ASSIGNED YET. Support for this needs to get implemented**
 
 * Define click events for OBA button in html, otherwise it might happen that the event handler gets lost when banner is moved by innerHTML copy	We will start with a regular event handler (not html). 
---> for V1.0 no further action required
+**--> for V1.0 no further action required**
 
 * We need a interface for the header and footer definitions. We want to support a standard header and footer (defined by bvdw or IAB) plus an extra section which can be used by the publisher
---> Marius Naumann wants to implement this until 04.05.2012
+**--> Marius Naumann wants to implement this until 04.05.2012**
 
 * Move all styles into seperate file and use safe selectors
---> Marius Naumann, until 04.05.2012
+**--> Marius Naumann, until 04.05.2012**
 
 * ID-Generation: add a safe method that returns a new adplayer ID
---> Still open if that’s necessary/beneficial. Marius Naumann will provide an example, until 04.05.2012.
+**--> Still open if that’s necessary/beneficial. Marius Naumann will provide an example, until 04.05.2012.**
 
 * Namespace: we decided to user $ADP as namespace	
 
 * Decision: for security reasons the OBA information needs to be plain text and mustn’t contain html or javascript
 	
 * Add a method to access the data in an adplayer instance, for example if the button is display inside a flash movie.
---> TASK NOT ASSIGNED YET
+**--> TASK NOT ASSIGNED YET**
  
 * When the message is called ‘unregister’ needs to be called to remove the data and clear the timeout. 	
---> TASK NOT ASSIGNED YET
+**--> TASK NOT ASSIGNED YET**
 
 * Create sample code / code template for trafficker	
---> TASK NOT ASSIGNED YET
+**--> TASK NOT ASSIGNED YET**
 
 * Test page: add a non-friendly-iframe example, add examples for banner movements, make the testpage public
---> Dennis Riedel (until?)
+**--> Dennis Riedel (until?)**
 
 
 ### Next steps
