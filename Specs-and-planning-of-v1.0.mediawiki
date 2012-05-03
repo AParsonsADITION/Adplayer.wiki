@@ -3,8 +3,18 @@ After a review of the code the team came to the conclusion that it’s a good st
 
 Open items
 
+{| cellpadding="20" cellspacing="0" border="1"
+|Friendly Iframe Support (transfer of data from parent into friendly iframe)
+|Ingrid (IG) will provide a first version, Andreas (AB) will continue the work on it
+|-
+|Brot
+|Torte
+|-
+|Butter
+|Eis 
+|}
 
-Friendly Iframe Support (transfer of data from parent into friendly iframe)	Ingrid (IG) will provide a first version, Andreas (AB) will continue the work on it
+	
 
 IG provided the first version, checked in in github
 
