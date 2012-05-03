@@ -1,18 +1,12 @@
 The team decided to use Ingrid Gräfens prototype as the basis for the next adplayer version.
 After a review of the code the team came to the conclusion that it’s a good starting point, but the team also identified a list of open items:
 
-Open items
+### Open items
 
-{| cellpadding="20" cellspacing="0" border="1"
-|Friendly Iframe Support (transfer of data from parent into friendly iframe)
-|Ingrid (IG) will provide a first version, Andreas (AB) will continue the work on it
-|-
-|Brot
-|Torte
-|-
-|Butter
-|Eis 
-|}
+
+Friendly Iframe Support (transfer of data from parent into friendly iframe)
+Ingrid (IG) will provide a first version, Andreas (AB) will continue the work on it
+
 
 	
 
