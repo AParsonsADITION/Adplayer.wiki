@@ -1,17 +1,20 @@
 ### Code base for developing v1.0
 
 The team decided to use Ingrid Gräfens prototype as the basis for the next adplayer version.
-After a review of the code the team came to the conclusion that it’s a good starting point, but the team also identified a list of open items:
+After a review of the code the team came to the conclusion that it’s a good starting point, but the team also identified a list of open items.
 
-### Open items
+### decisions
+
+* Fallback-Button: the team decided to support a fallback button position which is specified by the party who creates the first adplayer. The solution works, but it’s unclear how to handle popups.
+
+### Open items / ToDo's
 
 * Friendly Iframe Support (transfer of data from parent into friendly iframe)
-* * Ingrid (IG) will provide a first version (done)
-* * AB (ADITION) is working on this task based on IG’s version -> 2012-05-10
+--> Ingrid (IG) will provide a first version (done)
+--> AB (ADITION) is working on this task based on IG’s version -> 2012-05-10
 
   
-Fallback-Button: the team decided to support a fallback button position which is specified by the party who creates the first adplayer.
-The solution works, but it’s unclear how to handle popups.	
+	
 Non-Friendly-Iframe-Support: we make it optional, publisher can decide whether he wants to support non-friendly-iframes.	postMessage support needs to be added to registry. Andreas (AB) will do it
 
 AB (ADITION) is working on this task based on IG’s version -> 2012-05-10
