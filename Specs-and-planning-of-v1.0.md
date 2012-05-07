@@ -18,6 +18,7 @@ After a review of the code the team came to the conclusion that it’s a good st
 * fallback-button needs to be displayed if postMessage is not supported (if the browser doesn’t support it or the publisher has turned off the support)
 * Position of the fallback button is always in the top left corner, the regular button/icon is positioned by the banner, recommendation will be top-right. Top-left for the regular button is not allowed to avoid conflicts with a potential fallback button.
 * First version will not support event handling (received adimpressions etc) in the documentation we call every participant in the delivery chain a “party”, the abbreviation will be “p”. The first one (publisher) is p(0), the last one p(n). The last one is the one who creates the banner.
+* standard text for OBA Remarks in Adplayer can be found in [this document](http://rolloutadplayer.de/wordpress/wp-content/uploads/ddow_faq_120404_1500.docx), chapter 3.1
 
 
 ### Documentation
