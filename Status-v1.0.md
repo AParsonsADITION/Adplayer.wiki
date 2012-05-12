@@ -1,8 +1,8 @@
-## AdHoc Wiki Page for describing the status of Adplayer v1.0 development
+# AdHoc Wiki Page for describing the status of Adplayer v1.0 development
 
 Please give a short notice of the status from your point of view (with your initials)
 
-- Software release
+## Software release
 
 status in %
 
@@ -10,6 +10,22 @@ ToDo's (who & when)
 
 
 
-- Documentation
+## Documentation
 
-Implementation Guide - status in %
+### Implementation Guide's
+
+status in %
+
+ToDo's (who & when)
+
+
+### Example Pages
+
+status in %
+
+ToDo's (who & when)
+
+
+## remarks
+
+
