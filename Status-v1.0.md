@@ -27,5 +27,7 @@ ToDo's (who & when)
 
 
 ## remarks
-
+dsriedel:
+Working on example pages with latest version of adplayer.
+Update of wiki pages for how to initialize adplayer.
 
