@@ -1,3 +1,3 @@
 The latest AdPlayer builds can be downloaded here:
 
-[https://github.com/labadserver/Adplayer/downloads](https://github.com/labadserver/Adplayer/downloads)
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
